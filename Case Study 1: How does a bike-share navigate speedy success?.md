@@ -22,6 +22,26 @@ Q3: How can Cyclistic use digital media to influence casual riders to become mem
 Moreno, the director of marketing and my manager,has assigned me the first question to answer (i.e. Q1).
 
 #### Step 2: Prepare
+**Data Source: **The previous 12 months of trip data from November 2025 to October 2026 are used. The data is obtained from the official Motivate International Inc. repository, under the Divvy Data Licence Agreement.
+
+**Data Organisation:** The 12 CSV files are duplicated and stored in Google Drive, ensuring they are backed up before making changes. Each CSV file represents one calendar month, with the following columns:
+- ride_id
+- rideable_type
+- started_at 
+- ended_at 
+- start_station_name
+- start_station_id 
+- end_station_name
+- end_station_id
+- start_lat
+- start_lng
+- end_lat
+- end_lng
+- member_casual
+
+
+**Credibility (ROCCC):**  As the data comes from the company's internal tracking, it is Reliable, Original, Comprehensive, Current and Cited.
+
 
 
 
